@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maîtrise de Microsoft Word - FormaWeb</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .quiz-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .quiz-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .justification {
+            border-left: 4px solid #3b82f6;
+            background-color: #eff6ff;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12 px-6 shadow-lg">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block p-3 bg-white/20 rounded-full mb-4">
+                <i class="fas fa-file-word text-4xl"></i>
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold mb-2">🎓 Maîtrise de Microsoft Word</h1>
+            <p class="text-xl text-blue-100 opacity-90">Support de Formation - Niveau Débutant à Intermédiaire</p>
+            <div class="mt-6 flex justify-center gap-4">
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm">FormaWeb</span>
+                <span class="bg-white/20 px-4 py-1 rounded-full text-sm font-medium italic">Logiciels de Bureautique</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-12">
+        
+        <!-- Introduction -->
+        <section class="mb-16 text-center">
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Ce document regroupe les concepts essentiels pour la création, la mise en forme et l'exportation de documents professionnels avec Microsoft Word.
+            </p>
+        </section>
+
+        <!-- PARTIE 1 : QUIZ -->
+        <section class="mb-20">
+            <div class="flex items-center gap-3 mb-8 border-b pb-4">
+                <span class="bg-blue-600 text-white w-10 h-10 flex items-center justify-center rounded-lg font-bold">1</span>
+                <h2 class="text-2xl font-bold uppercase tracking-wide">Quiz de connaissances</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Q1 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">1. Les Polices 'Serif'</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Qu'est-ce qu'une police de type 'Serif' ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) Une police avec de petits empattements aux extrémités des lettres.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Le terme "Serif" désigne les petites extensions (traits) à la fin des caractères (ex: Times New Roman).
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">2. Le Saut de Page</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Quel raccourci permet d'insérer un "Saut de page" ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : C) Ctrl + Entrée.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Évite de décaler tout le texte lors de modifications ultérieures en évitant les multiples "Entrée".
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">3. Mise en forme</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Quel est le raccourci pour l'Italique ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) Ctrl + I.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Mnémotechnique : I pour Italique. (Ctrl + G = Gras, Ctrl + U = Souligné).
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">4. L'alignement "Justifié"</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Que signifie "Justifier" un texte ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : C) L'aligner simultanément sur les bords gauche et droit.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Crée un bloc de texte net, idéal pour les rapports et les livres.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">5. Erreurs Grammaticales</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Quelle couleur signale une erreur de grammaire ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) Bleu.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Bleu pour la grammaire, Rouge pour l'orthographe.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">6. L'outil "Gomme"</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Comment effacer toute la mise en forme ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) La Gomme (icône avec un A).
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Réinitialise le texte au style par défaut en un clic.
+                    </div>
+                </div>
+
+                <!-- Q7 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">7. Orientation Paysage</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Qu'est-ce que l'orientation "Paysage" ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) La feuille est plus large que haute.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Idéal pour les tableaux larges ou les certificats.
+                    </div>
+                </div>
+
+                <!-- Q8 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">8. Synonymes</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Comment trouver un synonyme rapidement ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) Clic droit sur le mot > Synonymes.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Accès direct au dictionnaire intégré de Word.
+                    </div>
+                </div>
+
+                <!-- Q9 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">9. L'interligne Standard</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Quel interligne pour un bon confort ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) 1,15.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Aère le texte sans trop gaspiller d'espace.
+                    </div>
+                </div>
+
+                <!-- Q10 -->
+                <div class="quiz-card bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-blue-700 mb-2">10. Le format PDF</h3>
+                    <p class="text-sm font-semibold mb-3 italic">Pourquoi exporter en PDF ?</p>
+                    <div class="bg-green-50 text-green-800 p-2 rounded mb-3 text-sm font-medium">
+                        Réponse : B) Pour empêcher la modification de la mise en page.
+                    </div>
+                    <div class="justification p-3 text-sm text-gray-700 italic">
+                        Fige le document pour tous les destinataires.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARTIE 2 : EXPERTISE -->
+        <section>
+            <div class="flex items-center gap-3 mb-8 border-b pb-4">
+                <span class="bg-blue-600 text-white w-10 h-10 flex items-center justify-center rounded-lg font-bold">2</span>
+                <h2 class="text-2xl font-bold uppercase tracking-wide">Expertise & Bonnes Pratiques</h2>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Grid Tips -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                        <div class="text-blue-600 mb-4 text-2xl"><i class="fas fa-desktop"></i></div>
+                        <h4 class="text-lg font-bold mb-3">Optimisation pour l'écran</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Privilégiez les polices <strong class="text-gray-900">Sans Serif</strong> (Arial, Calibri). Les empattements peuvent paraître flous sur certains écrans basse résolution.
+                        </p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+                        <div class="text-blue-600 mb-4 text-2xl"><i class="fas fa-print"></i></div>
+                        <h4 class="text-lg font-bold mb-3">Standards de rédaction</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Utilisez une taille de <strong class="text-gray-900">10 à 12 pts</strong>. C'est le standard professionnel garantissant lisibilité et sérieux.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Table Raccourcis -->
+                <div class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-6 py-4 text-sm font-bold uppercase">Raccourci</th>
+                                <th class="px-6 py-4 text-sm font-bold uppercase">Action</th>
+                                <th class="px-6 py-4 text-sm font-bold uppercase">Usage type</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 bg-white">
+                            <tr>
+                                <td class="px-6 py-4 font-mono font-bold text-blue-600">Ctrl + G</td>
+                                <td class="px-6 py-4 text-sm">Gras</td>
+                                <td class="px-6 py-4 text-sm text-gray-500">Mise en évidence de mots clés.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-mono font-bold text-blue-600">Ctrl + I</td>
+                                <td class="px-6 py-4 text-sm">Italique</td>
+                                <td class="px-6 py-4 text-sm text-gray-500">Citations, termes étrangers.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-mono font-bold text-blue-600">Ctrl + U</td>
+                                <td class="px-6 py-4 text-sm">Souligné</td>
+                                <td class="px-6 py-4 text-sm text-gray-500">Titres ou liens hypertextes.</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 font-mono font-bold text-blue-600">Ctrl + H</td>
+                                <td class="px-6 py-4 text-sm">Remplacer</td>
+                                <td class="px-6 py-4 text-sm text-gray-500">Correction massive rapide.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Expert Sections -->
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="p-6 bg-blue-50 rounded-xl">
+                        <h4 class="font-bold flex items-center gap-2 mb-2">
+                            <i class="fas fa-magic text-blue-600"></i> L'utilité du copier-coller "propre"
+                        </h4>
+                        <p class="text-sm text-gray-700">
+                            L'outil <strong>Gomme</strong> est indispensable après un copier-coller depuis le web pour éliminer les styles parasites et harmoniser le texte avec votre document.
+                        </p>
+                    </div>
+                    
+                    <div class="p-6 bg-gray-50 border border-gray-200 rounded-xl">
+                        <h4 class="font-bold flex items-center gap-2 mb-2">
+                            <i class="fas fa-list-ol text-gray-800"></i> Puces vs Numérotation
+                        </h4>
+                        <p class="text-sm text-gray-700">
+                            Utilisez la <strong>numérotation</strong> pour des étapes ou procédures chronologiques, et les <strong>puces</strong> pour des listes sans ordre spécifique.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="mb-4 text-white font-bold">nabil  &copy; 2026</p>
+            <p class="text-sm">Ce guide est un support pédagogique exclusif. Toute reproduction interdite.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
